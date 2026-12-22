@@ -260,3 +260,4 @@ Today we learned:
 7. Grouping Rare Categories
 8. Avoiding Data Leakage
 """)
+# Important: Is code mein car dataset practice ke liye khud banaya gaya hai, isliye kisi external CSV ki zaroorat nahi. OneHotEncoder ka sparse_output=False recent Scikit-learn versions ke liye hai.
